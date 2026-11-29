@@ -75,10 +75,10 @@ shortcut-rerecord-toggle = [1-5]
 shortcut-rerecord-toggle-label = ဢတ်းၶလိပ်ႉမႂ်ႇ
 shortcut-discard-ongoing-recording = ESC
 shortcut-discard-ongoing-recording-label = ပႅတ်ႈဢၼ်တိုၵ်ႉဢတ်းဝႆႉယူႇ
-shortcut-submit = Return
+shortcut-submit = ပွၵ်ႈၶိုၼ်း
 shortcut-submit-label = သူင်ႇၶလိပ်ႉ
 request-language-text = ဢမ်ႇပႆႇႁၼ်ၽႃႇသႃႇၸဝ်ႈၵဝ်ႇၼိူဝ် Common Voice ၸွင်ႇၸႂ်ႈ?
-request-language-button = ယွၼ်းၽႃႇသႃႇ
+request-language-button = တုၵ်းယွၼ်းၽႃႇသႃႇ
 
 ## Listen Shortcuts
 
@@ -95,9 +95,9 @@ shortcut-vote-no = n
 
 ## Validation criteria
 
-contribution-criteria-nav = ထၢၼ်မၢႆလၵ်းၸဵင်
-contribution-criteria-link = ႁူႉပွင်ႇထၢၼ်မၢႆလၵ်းၸဵင် ၵၢၼ်ၶဝ်ႈႁူမ်ႈၸွႆႈထႅမ်
-contribution-criteria-page-title = ထၢၼ်မၢႆလၵ်းၸဵင် ၵၢၼ်ၶဝ်ႈႁူမ်ႈၸွႆႈထႅမ်
+contribution-criteria-nav = ပိူင်တႅပ်းတတ်း
+contribution-criteria-link = ႁူႉပွင်ႇပိူင်တႅပ်းတတ်း ၵၢၼ်ၶဝ်ႈႁူမ်ႈၸွႆႈထႅမ်
+contribution-criteria-page-title = ပိူင်တႅပ်းတတ်း ၵၢၼ်ၶဝ်ႈႁူမ်ႈၸွႆႈထႅမ်
 contribution-criteria-page-description = ႁူႉပွင်ႇလွင်ႈတၢင်းဢၼ်လူဝ်ႇလႆႈထတ်း မိူဝ်ႈထွမ်ႇၶႅပ်းသဵင် လႄႈ ၸွႆႈႁဵတ်းႁႂ်ႈၵၢၼ်ဢတ်းသဵင်ၶွင်ၸဝ်ႈၵဝ်ႇမီးၼမ်ႉၵတ်ႉလီလိူဝ်တိူဝ်းမႃးပႃး!
 contribution-for-example = တူဝ်ယၢင်ႇ
 contribution-misreadings-title = လူဢၢၼ်ႇၽိတ်း

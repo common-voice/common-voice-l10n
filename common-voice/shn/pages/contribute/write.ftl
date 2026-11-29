@@ -1,11 +1,11 @@
 ## WRITE PAGE
 
-write = တႅမ်ႈ
-write-instruction = သႂ်ႇ <icon></icon> ၶေႃႈၵႂၢမ်း ဢၼ်ပဵၼ်သုၼ်ႇၵူၼ်းတင်းၼမ်
+write = ၽိူမ်ႉၶေႃႈၵႂၢမ်း
+write-instruction = သႂ်ႇ <icon></icon> ၶေႃႈၵႂၢမ်းဢၼ်ပဵၼ်သုၼ်ႇၵူၼ်းတင်းၼမ်
 write-page-subtitle = ၶေႃႈၵႂၢမ်း ဢၼ်မႃးၶဝ်ႈႁူမ်ႈၵမ်ႉထႅမ် တီႈၼႆႈ တေထုၵ်ႇဢဝ်ၵႂႃႇထႅမ်သႂ်ႇၼႂ်း ၸုမ်ႇၶေႃႈမုၼ်း (Dataset) ဢၼ်မီးဝႂ်သူၼ်ႇသၢင်ႈCC0 ပုၼ်ႈတႃႇၵူၼ်းတင်းၼမ် ၸၢင်ႈဢဝ်ၵႂႃႇၸႂ်ႉလႆႈလွတ်ႈလႅဝ်းၶႃႈ။
 sentence =
     .label = တူၼ်ႈထႅဝ်ၶေႃႈၵႂၢမ်း
-sentence-input-placeholder = သႂ်ႇပၼ် ၶေႃႈၵႂၢမ်း ဢၼ်ပဵၼ် သုၼ်ႇၵူၼ်းတင်းၼမ်တီႈၼႆႈ
+sentence-input-placeholder = သႂ်ႇပၼ် ၶေႃႈၵႂၢမ်း ဢၼ်ပဵၼ်သုၼ်ႇၵူၼ်းတင်းၼမ်တီႈၼႆႈ
 small-batch-sentence-input-placeholder = သႂ်ႇပၼ် ၶေႃႈၵႂၢမ်း ဢၼ်ပဵၼ်သုၼ်ႇၵူၼ်းတင်းၼမ် တီႈၼႆႈ
 citation-input-placeholder = လူဝ်ႇလႆႈမီးတီႈဢၢင်ႈဢိင်ငဝ်ႈႁၢၵ်ႈၶေႃႈၵႂၢမ်းၸဝ်ႈၵဝ်ႇ (လူဝ်ႇ)
 citation =
@@ -20,7 +20,7 @@ new-sentence-rule-4 = ၵပ်းလေႃးတူဝ်လိၵ်ႈ လႄ
 new-sentence-rule-5 = ဢမ်ႇႁႂ်ႈမီးတူဝ်ၼပ်ႉ လႄႈ ၶိူင်ႈမၢႆၶိုၵ်ႉတွၼ်း
 new-sentence-rule-6 = ဢမ်ႇႁႂ်ႈမီးတူဝ်လိၵ်ႈတၢင်ႇၽႃႇသႃႇလေႃး
 new-sentence-rule-7 = သႂ်ႇပႃးလွင်ႈဢၢင်ႈဢိင် ဢၼ်ထုၵ်ႇမႅၼ်ႈ
-new-sentence-rule-8 = ထုၵ်ႇလီပဵၼ်ၵႂၢမ်းလၢတ်ႈဢၼ်ပဵၼ်သၽႃႇဝ (ႁႂ်ႈဢၢၼ်ႇၶေႃႈၵႂၢမ်းလႆႈငၢႆႈၶႃႈ)
+new-sentence-rule-8 = ထုၵ်ႇလီပဵၼ်ၵႂၢမ်းလၢတ်ႈဢၼ်ပဵၼ်သၽႃႇဝ (ႁႂ်ႈဢၢၼ်ႇၶေႃႈၵႂၢမ်းလႆႈငၢႆႈ)
 login-instruction-multiple-sentences = <loginLink>လွၵ်ႉၶဝ်ႈ</loginLink> ဢမ်ႇၼၼ် <loginLink>လူင်းသၢႆမၢႆ</loginLink> တႃႇထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်းလၢႆလၢႆၶေႃႈၵမ်းလဵဝ်
 how-to-cite = ၵၢၼ်သႂ်ႇလွင်ႈဢၢင်ႈဢိင်
 how-to-cite-explanation-bold = သႂ်ႇလိင်ႉ URL ဢမ်ႇၼၼ် ၸိုဝ်ႈတဵမ်ၶွင်ၵၢၼ်တႅမ်ႈၽိုၼ်လိၵ်ႈ
@@ -32,7 +32,7 @@ add-sentence-error = မီးလွင်ႈၽိတ်းပိူင်း (
 required-field = ၶႅၼ်းတေႃႈထႅမ်သႂ်ႇလွၵ်းၼႆႉၶႃႈ။
 single-sentence-submission = ၵၢၼ်သူင်ႇၶေႃႈၵႂၢမ်းထႅဝ်လဵဝ်
 small-batch-sentence-submission = ၵၢၼ်သူင်ႇၶေႃႈၵႂၢမ်းပဵၼ်ၸုပ်ႈယွႆႈ
-bulk-sentence-submission = ၵၢၼ်သူင်ႇၶေႃႈၵႂၢမ်းပဵၼ်ၸုပ်ႈလူင်တင်းၼမ်တင်းလၢႆ
+bulk-sentence-submission = ၵၢၼ်သူင်ႇၶေႃႈၵႂၢမ်းတင်းၼမ်ပဵၼ်ၸုပ်ႈလဵဝ်
 single-sentence = ထႅဝ်လဵဝ်
 small-batch-sentence = ၸုပ်ႈယွႆႈ
 bulk-sentence = ၸုပ်ႈၼမ်
@@ -59,7 +59,7 @@ media_entertainment = ၵၢၼ်သိုဝ်ႇၶၢဝ်ႇ လႄႈလ
 # Sentence Domain dropdown option
 nature_environment = သၽႃႇဝ လႄႈ သိင်ႇဝႅတ်ႉလွမ်ႉ
 # Sentence Domain dropdown option
-news_current_affairs = ၶၢဝ်ႇငၢဝ်း လႄႈ လွင်ႈတၢင်းမိူဝ်ႈလဵဝ်
+news_current_affairs = ၶၢဝ်ႇငၢဝ်း ႄႈလွင်ႈတၢင်းမိူဝ်ႈလဵဝ်
 # Sentence Domain dropdown option
 technology_robotics = ပၢႆးၸၢင်ႊ လႄႈ ပၢႆးႁၢင်ႈၸၢၵ်ႈ
 sentence-variant-select-label = ၶေႃႈၵႂၢမ်းဢၼ်လႅၵ်ႈလၢႆႈ
@@ -87,7 +87,7 @@ upload-progress-text = တိုၵ်ႉသူင်ႇၶိုၼ်ႈယူ
 sc-bulk-submit-confirm = ၶႃႈႁဝ်း ယိုၼ်ယၼ်ဝႃႈ ၶေႃႈၵႂၢမ်းၸိူဝ်းၼႆႉ  <wikipediaLink>ပဵၼ်သုၼ်ႇၵူၼ်းတင်းၼမ်</wikipediaLink>  လႄႈ ၶႃႈႁဝ်းမီးသုၼ်ႇသူင်ႇၶိုၼ်ႈလႆႈယူႇၶႃႈ။
 bulk-upload-success-toast = သူင်ႇၶိုၼ်ႈၶေႃႈၵႂၢမ်းပဵၼ်ၸုပ်ႈ ယဝ်ႉတူဝ်ႈလီငၢမ်းယဝ်ႉၶႃႈ
 bulk-upload-failed-toast = သူင်ႇၶိုၼ်ႈဢမ်ႇလႆႈၶႃႈ၊ၶႅၼ်းတေႃႈၸၢမ်းထႅင်ႈၵမ်းၼိုင်ႈၶႃႈ။
-bulk-submission-success-header = ဢၼ်မႃးၶဝ်ႈႁူမ်ႈၵမ်ႉထႅမ်သူင်ႇၶေႃႈၵႂၢမ်းပဵၼ်ၸုပ်ႈၶႃႈ!
+bulk-submission-success-header = ယိၼ်းၸူမ်းၶွပ်ႈၸႂ်ထိုင် ၽူႈၸွႆႈထႅမ်ဢၼ်သူင်ႇမႃးတင်းၼမ်
 bulk-submission-success-subheader = ၸဝ်ႈၵဝ်ႇ တိုၵ်ႉၸွႆႈထႅမ်ပၼ် Common Voice ႁႂ်ႈထိုင်ယိူင်းမၢႆတၢင်းၼမ်ၶေႃႈၵႂၢမ်းၵူႈဝၼ်းဝၼ်းၶႃႈၼႃႈ။
 upload-more-btn-text = သူင်ႇၶိုၼ်ႈၶေႃႈၵႂၢမ်းထႅင်ႈလႆႈယူႇႁႃႉ?
 file-invalid-type = ၾၢႆႊလ် ဢမ်ႇထုၵ်ႇမႅၼ်ႈၸွမ်းပိူင်ၶႃႈ
@@ -99,7 +99,7 @@ too-many-files = ၾၢႆႊလ်ၼမ်ပူၼ်ႉတီႈၼႃႇ
 
 # <icon></icon> will be replaced with an icon that represents writing a sentence
 small-batch-instruction = <icon></icon> ထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်းဢၼ်ပဵၼ်သုၼ်ႇၵူၼ်းတင်းၼမ်။
-multiple-sentences-error = ၸဝ်ႈၵဝ်ႇ ဢမ်ႇၸၢင်ႈထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်းလၢႆလၢႆထႅဝ် ၼႂ်းလွၵ်းတႃႇသူင်ႇၶေႃႈၵႂၢမ်းထႅဝ်လဵဝ်ၶႃႈ။
+multiple-sentences-error = ၸဝ်ႈၵဝ်ႇ ဢမ်ႇၸၢင်ႈထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်းလၢႆထႅဝ် ၼႂ်းလွၵ်းတႃႇသူင်ႇၶေႃႈၵႂၢမ်းထႅဝ်လဵဝ်ၶႃႈ။
 exceeds-small-batch-limit-error = ဢမ်ႇၸၢင်ႈသူင်ႇၶေႃႈၵႂၢမ်းလႆႈလိူဝ် 1000 ထႅဝ်
 # $retryLimit represents the amount of time in minutes a user has to wait to retry an upload
 rate-limit-toast-message-minutes =
@@ -150,14 +150,14 @@ add-sentences = ထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်း
 
 write-contribute-menu-tooltip = ထႅမ်သႂ်ႇ လႄႈ ၵူတ်ႇထတ်းၶေႃႈၵႂၢမ်း၊ ထႅမ်သႂ်ႇၶေႃႈထၢမ်၊ ထွတ်ႇသဵင်ပဵၼ်တူဝ်လိၵ်ႈ"
 add-sentences-menu-item-tooltip = ထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်း
-review-sentences-menu-item-tooltip = ၶိုၼ်းထတ်းသၢင်ၶေႃႈၵႂၢမ်း
+review-sentences-menu-item-tooltip = ထတ်းသၢင်ၶေႃႈၵႂၢမ်း
 add-questions-menu-item-tooltip = ထႅမ်သႂ်ႇၶေႃႈထၢမ်
 review-questions-menu-item-tooltip = ၵူတ်ႇထတ်းၶေႃႈသင်ႇ
 transcribe-audio-menu-item-tooltip = ထွတ်ႇသဵင်ဢတ်း ႁႂ်ႈပဵၼ်တူဝ်လိၵ်ႈ
 
 ## MENU ITEM ARIA LABELS
 
-write-contribute-menu-aria-label = တႅမ်ႈမေႇၼူး တၢင်းလိူၵ်ႈ
+write-contribute-menu-aria-label = တႅမ်ႈမေးၼူး တၢင်းလိူၵ်ႈ
 add-sentences-menu-item-aria-label = ထႅမ်သႂ်ႇၶေႃႈၵႂၢမ်းမႂ်ႇ ႁႂ်ႈတူင်ႇဝူင်းလႆႈလူဢၢၼ်ႇ။
 review-sentences-menu-item-aria-label = ၵူတ်ႇထတ်းၶေႃႈၵႂၢမ်း ဢၼ်တူင်ႇဝူင်းလႆႈသူင်ႇၶဝ်ႈမႃးဝႆႉ
 add-questions-menu-item-aria-label = သူင်ႇၶေႃႈထၢမ်မႂ်ႇ ႁႂ်ႈတူင်ႇဝူင်းၵူၼ်း လႆႈလူဢၢၼ်ႇလႄႈတွပ်ႇ။

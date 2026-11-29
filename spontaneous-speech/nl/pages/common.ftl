@@ -9,7 +9,7 @@ platform-language = Platformtaal:
 platform-language-tooltip-text = Wijzigt alleen websitetekst.
 # Label for contribution switcher on contribution pages, $language represents the current language the user is contributing to
 # Text wrapped in <strong></strong> will be shown in bold
-contribution-picker-label = Bijdragen aan gegevensset voor { $language }
+contribution-picker-label = Bijdragen aan gegevensset voor het <bold>{ $language }</bold>
 contribution-picker-tooltip-text = Wijzigt de taalgegevensset waaraan u bijdraagt
 coming-soon = Meer talen volgen binnenkort
 media-recorder-api-not-supported = De MediaRecorder-API wordt niet ondersteund in uw browser.
@@ -51,6 +51,7 @@ accept-privacy-and-terms = Ik ga akkoord met de <termsLink>Voorwaarden</termsLin
 ms-MY = Bahasa-Maleis
 el-CY = Cypriotisch Grieks
 pt-BR = Braziliaans-Portugees
+ts-MZ = Xichangana
 
 ## Language search component
 

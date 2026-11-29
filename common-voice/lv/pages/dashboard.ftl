@@ -12,7 +12,7 @@ awards = Apbalvojumi
 you = Jūs
 everyone = Citi
 contribution-activity = Līdzdarbība
-top-contributors = Aktīvākie dalībnieki
+top-contributors = Čaklākie līdzdalībnieki
 recorded-clips = Ierakstītie ieraksti
 validated-clips = Pārbaudītie ieraksti
 total-approved = Kopā apstiprinātie
@@ -25,7 +25,7 @@ show-ranking = Rādīt manu rangu
 ## Custom Goals
 
 get-started-goals = Sāciet ar mērķiem
-create-custom-goal = Izveidojiet pielāgotu mērķi
+create-custom-goal = Izveidot pielāgotu mērķi
 goal-type = Kādu mērķi vēlaties izveidot?
 both-speak-and-listen = Abi
 both-speak-and-listen-long = Abi (runāšanas un klausīšanās)
@@ -39,7 +39,7 @@ lose-goal-progress-warning = Pēc mērķa labošanas var zaudēt esošo virzību
 want-to-continue = Vai vēlaties turpināt?
 finish-editing = Vispirms pabeigt labošanu?
 lose-changes-warning = Ja aiziesiet tagad, jūs zaudēsit izmaiņas
-build-custom-goal = Izveidojiet pielāgotu mērķi
+build-custom-goal = Veidot pielāgotu mērķi
 help-reach-hours-pluralized =
     { $hours ->
         [zero] Palīdziet sasniegt { $hours } stundu { $language } valodā ar savu mērķi
@@ -58,7 +58,9 @@ activity-needed-calculation-fixed = 100 cilvēku, kas ieraksta 100 teikumu dien�
 how-many-per-day = Lieliski! Cik ierakstu dienā?
 how-many-a-week = Lieliski! Cik ierakstu nedēļā?
 which-goal-type = Vai vēlaties runāt, klausīties vai abus?
-receiving-emails-info = Es vēlos saņemt e-pasta ziņojumus, piemēram, mērķa atgādinājumus, progresa atjauninājumus un informatīvos biļetenus par šo projektu.
+receiving-emails-info =
+    Pašreiz ir iestatīts saņemt e-pasta ziņojumus, piemēra, mērķa atgādinājumus,
+    virzības atjauninājumus un biļetenus par Common Voice
 not-receiving-emails-info =
     Pašlaik jums ir iestatīts <bold> NESAŅEMT </bold> e-pastus, piemēram, atgādinājumus par mērķiem, 
     progresa atjauninājumus un informatīvos izdevumus par Common Voice
@@ -68,8 +70,8 @@ n-clips-pluralized =
         [one] { $count } ieraksti
        *[other] { $count } ierakstu
     }
-help-share-goal = Palīdziet mums atrast vairāk balsu, dalieties ar savu mērķi
-confirm-goal = Apstipriniet mērķi
+help-share-goal = Palīdzi mums atrast vairāk balsu, dalies ar savu mērķi
+confirm-goal = Apstiprināt mērķi
 goal-interval-weekly = Reizi nedēļā
 # $type is one of share-goal-type-*
 share-n-daily-contribution-goal = Dalieties ar savu { $count } ierakstu ikdienas mērķi { $type }
@@ -79,12 +81,12 @@ share-goal-type-speak = Runāšana
 share-goal-type-listen = Klausīšanās
 share-goal-type-both = Runāšana un klausīšanās
 # LINK will be replaced with the current URL
-goal-share-text = Es tikko izveidoju savu balss talkas mērķi #CommonVoice - pievienojieties man un palīdziet iekārtām iemācīt saprast latviešu valodu { $link }
+goal-share-text = Es tikko izveidoju savu balss talkas mērķi #CommonVoice — pievienojies man un palīdzi iekārtām iemācīt saprast { $link }
 weekly-goal-created = Jūsu nedēļas mērķis ir izveidots
 daily-goal-created = Jūsu ikdienas mērķis ir izveidots
-track-progress = Sekojiet progresam šeit statistikas lapā.
+track-progress = Seko virzībai apkopojuma lapā!
 return-to-edit-goal = Atgriezies šeit, lai jebkurā laikā labotu savu mērķi!
-share-goal = Dalies ar savu mērķi
+share-goal = Kopīgot manu mērķi
 
 ## Goals
 

@@ -15,14 +15,14 @@ how-spontaneous-speech-works = Kā darbojas spontānā runa
 prompt-bubble-title = <mark>Jautājums</mark>
 prompt-bubble-subtitle = Mēs parādīsim jums jautājumu
 # text wrapped in <mark></mark> will have a blue background
-respond-bubble-title = <mark>Atbilde</mark>
-respond-bubble-subtitle = Atbildiet uz jautājumu savā dabiskajā runas veidā
+respond-bubble-title = <mark>Atbildēt</mark>
+respond-bubble-subtitle = Jāatbild tik dabiski, cik vien iespējams
 # text wrapped in <mark></mark> will have a blue background
 transcribe-bubble-title = <mark>Pārrakstīt</mark>
-transcribe-bubble-subtitle = Pārrakstiet ko dzirdat audio ierakstā
+transcribe-bubble-subtitle = Pieraksti to, ko dzirdi skaņas ierakstos
 # text wrapped in <mark></mark> will have a blue background
 check-bubble-title = <mark>Pārbaudīt</mark>
-check-bubble-subtitle = Pārbaudiet vai audio ierakstā dzirdamais ir pierakstīts pareizi
+check-bubble-subtitle = Tu pārbaudi, vai pierakstītais atbilst skaņas ierakstam
 # text wrapped in <mark></mark> will have a blue background
 data-bubble-title = <mark>Dati</mark>
 data-bubble-subtitle = Mēs laiku pa laikam publicējam savāktos datus
@@ -31,7 +31,7 @@ contact-us-title = Vai vēlaties iesaistīties šajā projektā vai sadarboties 
 contact-us-email = E-pasts: <emailFragment>commonvoice@mozilla.com</emailFragment>
 signup-form-title = Vai jau esat mūsu Common Voice spontānās runas projekta beta testēšanas grupā?
 signup-terms = Noklikšķinot uz “Sūtīt saiti uz manu e-pastu”, jūs piekrītat mūsu <termsLink>pakalpojuma sniegšanas noteikumiem</termsLink> un <privacyLink>privātuma politikai</privacyLink>, kā arī tam, ka Mozilla var jums e-pastā sniegt informāciju par to, kā piedalīties Common Voice spontānās runas projekta Beta testēšanā.
-signup-input-placeholder = Ievadiet savu epastu
+signup-input-placeholder = Ievadi savu e-pasta adresi
 signup-button-value = Sūtīt saiti uz manu e-pastu
 footer-text-privacy = <privacyLink>Konfidencialitāte</privacyLink>
 footer-text-terms = <termsLink>Noteikumi</termsLink>

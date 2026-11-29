@@ -12,8 +12,10 @@ abq = Abaza 阿巴札語
 ace = Acehnese 亞齊語
 ady = Adyghe (West Circassian) 西切爾克斯阿迪格語
 af = Afrikaans 南非荷蘭語
+aii = 亞述新亞拉姆語
 ajg = Adja 語
 aln = Gheg Albanian 蓋格阿爾巴尼亞語
+alt = 南阿爾泰語
 am = Amharic 阿姆哈拉語
 an = Aragonese 亞拉岡語
 ar = Arabic 阿拉伯語
@@ -39,6 +41,7 @@ bfd = Bafut 語
 bft = Balti 語
 bg = Bulgarian 保加利亞語
 bgp = Eastern Balochi 東俾路支語
+bin = 埃多語
 bkh = Bakoko 語
 bkm = Kom 語
 bm = Bambara 班巴拉語
@@ -53,6 +56,7 @@ brx = Bodo 語
 bs = Bosnian 波士尼亞語
 bsh = Kateviri 語
 bsk = Brushaski 布魯夏斯基語
+bsy = 沙巴比沙亞語
 btv = Bateri 語
 bum = Bulu 語
 bxk = Bukusu 語
@@ -60,12 +64,14 @@ bxr = Buryat 布里亞特語
 byv = Medumba 語
 ca = Catalan 加泰隆語
 cak = Kaqchikel 喀克其奎語
-cdo = Eastern Min 閩東語
+cdo = 閩東語
+ce = 車城語
 cgg = Chiga 奇加語
 cjk = Chokwe 紹奎語
 ckb = Central Kurdish 中庫德語
 cnh = Hakha Chin 語
 co = Corsican 科西嘉語
+cpx = 興化語
 cpy = Asheninka, South Ucayali 語
 crh = Crimean Tatar 克里米亞韃靼語
 cs = Czech 捷克語
@@ -86,6 +92,7 @@ dsb = Lower Sorbian 下索布語
 dua = Duala 杜阿拉語
 dv = Dhivehi 迪維希語
 dyu = Dioula 語
+dz = 宗卡語
 ebr = Ebrie 語
 ee = Ewe 埃維語
 eko = Ekoti 語
@@ -111,6 +118,7 @@ fuf = Pular Guinea 幾內亞富拉語
 fy-NL = Frisian 菲士蘭語
 ga-IE = Irish 愛爾蘭語
 gaa = Ga 加語
+gcf = 馬丁尼克克里奧語
 gej = Mina 密納語
 ggg = Gurgula 語
 gid = Guidar 語
@@ -131,6 +139,7 @@ gwt = Gawarbaiti 語
 gya = Northwest Gbaya 語
 ha = Hausa 豪薩語
 hac = Gorani 戈拉尼語
+hak = 客家話
 haz = Hazargi 語
 hch = Wixárika 語
 he = Hebrew 希伯來語
@@ -153,9 +162,9 @@ ie = Interlingue 西方國際語
 ig = Igbo 伊博語
 ipk = Iñupiaq 因紐皮雅克語
 is = Icelandic 冰島語
-it = Italian 義大利語
+it = 意大利語
 izh = Izhorian 伊喬里亞語
-ja = Japanese 日語
+ja = 日本話
 jam = Jamaican Patois 牙買加克里奧爾語
 jbo = Lojban 邏輯語
 jgo = Ngomba 語
@@ -177,16 +186,22 @@ km = Khmer 高棉語
 kmr = Kurmanji Kurdish 北庫德語
 kn = Kannada 康納達語
 knn = Konkani (Devanagari) 天城體孔卡尼語
-ko = Korean 韓語
+ko = 韓國話
 koo = Konzo 語
+kpo = 克波索語
 kpv = Komi-Zyrian 科米語
+krc = 卡拉恰伊-巴爾卡爾語
+ks = 喀什米爾語
 ksf = Bafia 語
 kw = Cornish 康瓦爾語
 ky = Kyrgyz 吉爾吉斯語
+la = 拉丁語
 lb = Luxembourgish 盧森堡語
 leu = Kara 卡拉語
+lez = 列茲金語
 lg = Luganda 盧干達語
 lij = Ligurian 利古里亞語
+lir = 科洛誇語
 lke = Kenyi 語
 ln = Lingala 林格拉語
 lo = Lao 寮語
@@ -213,7 +228,8 @@ mos = Mossi 莫西語
 mqh = Tlazoyaltepec Mixtec 語
 mr = Marathi 馬拉提語
 mrj = Hill Mari 山地馬里語
-ms = Malay 馬來語
+ms = 馬來話
+msi = 沙巴馬來話
 mt = Maltese 馬爾他語
 mxu = Mada 語
 my = Burmese 緬甸語
@@ -352,6 +368,12 @@ email-opt-in-info-sub-with-challenge = 來訂電子批，比論講挑戰、目�
 email-opt-in-privacy-v2 = 若欲收電子批，就表示你同意 Mozilla 照<privacyLink>隱私權保護政策</privacyLink>所說明的方式來處理遮的資訊。
 indicates-required = * 表示彼个欄位必須愛寫
 not-available-abbreviation = 無適用
+# Text shown on a button that can be clicked to copy text to the clipboard
+copy = 複製
+# Text shown on a button that can be clicked to cancel an action
+cancel = 取消
+# Text shown on a button that can be clicked to delete an item
+delete = 刣掉
 
 ## Donate banner
 
@@ -364,3 +386,19 @@ languages-donate-banner-cta = <mark>您的研究</mark><br/><mark>敢有使用 C
 languages-donate-banner-cta-explanation = Common Voice 是由捐款和補助金資助！咱非常歡迎佮學術界、公民社會佮產業研究人員合作。Common Voice 會當免費使用，毋過若是會當透過補助金提案來為平台佮托管費用做出貢獻，將會非常有幫助。
 localization-select =
     .label = 選擇語言 / 語系
+
+## MDC Announcement
+
+# Button text for MDC announcement
+announcement-mdc-button-text = 加入 Mozilla 資料集合
+# Aria text for button which opens MDC on a new page
+announcement-mdc-button-aria-text = 用新的頁籤來開
+
+## Common Language/Dataset Selector & SearchBox Related
+
+searchbox-default-placeholder = 撨揣...
+searchbox-default-aria-label = 撨揣
+dropdown-no-results = 無揣著
+dataset-searchbox-placeholder = 撨濟一个語言…
+dataset-searchbox-aria-label = 撨濟一个語言
+request-new-language = 要求新的語言
