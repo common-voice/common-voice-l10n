@@ -12,7 +12,7 @@ dont-subheader = ယႃႇပေႉႉ
 
 varying-pronunciations = လွင်ႈဢွၵ်ႇသဵင်ဢၼ်ပႅၵ်ႇပိူင်ႈ
 misreadings = လွင်ႈလူဢၢၼ်ႇၽိတ်း
-offensive-content = ​​ၶေႃႈၵႂၢမ်ဢးမ်ႇၵိုင်ႇလႅပ်ႈ
+offensive-content = လွင်ႈတၢင်းဢၼ်ဢမ်ႇၵိုင်ႇလႅပ်ႈ
 background-noise = သဵင်သုၵ်ႉယုင်ႈၽၢႆႇၼွၵ်ႈ
 background-voices = သဵင်ၵူၼ်းဢုပ်ႇၵၼ်
 volume = ၸၼ်ႉသဵင်
@@ -35,7 +35,7 @@ misreadings-explanation-4 = ႁၢႆဝႆႉတူဝ် 's' တီႈသု�
 misreadings-explanation-5 = လွင်ႈလူဢၢၼ်ႇတူဝ်ယေႃႈ ဢၼ်ဢမ်ႇမီးဝႆႉတႄႉ မိူၼ်ၼင်ႇဢၢၼ်ႇ "We're" တႅၼ်းတီႈ "We are" ဢမ်ႇၼၼ် ပိၼ်ႈၶိုၼ်းၵၼ်။
 misreadings-explanation-6 = ႁၢႆဝႆႉသဵင်တူဝ်ၶေႃႈၵႂၢမ်းလိုၼ်းသုတ်း ယွၼ်ႉတတ်းသဵင်ဢတ်း ဝႆးပူၼ်ႉတီႈ။
 misreadings-explanation-7 = ၶတ်းၸႂ်ဢၢၼ်ႇၶေႃႈၵႂၢမ်းၶေႃႈလဵဝ် ၶိုၼ်းလၢႆပွၵ်ႈ။
-misreadings-example-1 = ႁဝ်းၶႃႈတေဢွၵ်ႇၵႂႃႇၵိၼ်ၵေႃႇၾီႇၶႃႈ။
+misreadings-example-1 = ႁဝ်းၶႃႈတိုၵ်ႉတေၵႂႃႇၵိၼ်ၵေႃႇၾီႇ
 misreadings-example-2 = ႁဝ်းၶႃႈတိုၵ်ႉတေၵႂႃႇၵိၼ်ၵေႃႇၾီႇ
 misreadings-example-3 = ႁဝ်းၶႃႈတိုၵ်ႉတေၵႂႃႇၵိၼ်ၵေႃႇၾီႇ
 misreadings-example-4 = မႅင်းၽိုင်ႈလူင် မိၼ်လတ်းၵႂႃႇ ဝႆးဝႆး
@@ -45,10 +45,10 @@ misreadings-tip-3 = [လွင်ႈတၢင်း ဢမ်ႇၵိုင်�
 background-noise-explanation =
     ၸဝ်ႈၵဝ်ႇ လူဝ်ႇလႆႈငိၼ်းၸႅင်ႈလႅင်း ၵူႈၶေႃႈၵႂၢမ်း ဢၼ်မီးၼႂ်းသဵင်ဢတ်းၼၼ်ႉၶႃႈ။ ႁဝ်းၶႃႈ လူဝ်ႇႁႂ်ႈၶိူင်ႈၸၢၵ်ႈလဵပ်ႈႁဵၼ်း ဢႄးလ်-ၵူဝ်ႇ-ရီႇ-တိုမ်ႊ(Machine learning algorithms) ၸၢင်ႈၵုမ်းထိင်းၸတ်းၵၢၼ်လႆႈ 
     သဵင်ၽၢႆႇလင် ဢၼ်လၢႆလၢႆမဵဝ်းၼၼ်ႉသေဢမ်ႇၵႃး သဵင်ဢၼ်ႁႅင်း ဢမ်ႇၼၼ် သဵင်ၽၢႆႇလင်ၽဵင်းၵႂၢမ်းဢၼ်မီးသဵင်ဢၼ်ၼိမ်သဝ်းၼၼ်ႉၵေႃႈ တေၸၢင်ႊႁပ်ႉလႆႈ သင်ဝႃႈ ၶဝ်ဢမ်ႇႁႄႉႁၢမ်ႈ လွင်ႈလႆႈငိၼ်းၶေႃႈၵႂၢမ်းတင်းမူတ်းၼၼ်ႉ။ သင်ၸိူဝ်ႉဝႃႈ မီးသဵင်တႅၵ်ႇ “သဵင်ၶၢတ်ႇ (Crackles / Breaking up) ဢၼ်မႃးယႃံၵဝ်းႁဵတ်းႁႂ်ႈၸဝ်ႈၵဝ်ႇဢမ်ႇလႆႈငိၼ်းၶေႃႈၵႂၢမ်းၼႆ လူဝ်ႇလႆႈၼဵၵ်ႈပၢၵ်ႈ(Reject) သဵင်ဢတ်းၼၼ်ႉပႅတ်ႈ ၶႃႈၼႃႈ။
-background-noise-example-1 = တူဝ်သတ်းယၵ်းလူင် ၻႆၢႇၼူဝ်ႇသေႃး  ၼႂ်းပၢၼ်ထရၢႆႇဢႅတ်းသိတ်ႉ(Triassic period)။
+background-noise-example-1 = တူဝ်သတ်းလူင် ၻႆၢႇၼူဝ်ႇသေႃး  ၼႂ်းပၢၼ် Triassic period
 background-noise-example-2 = [Sneeze] တူဝ်သတ်းလူင် ၻႆၢႇၼူဝ်ႇသေႃး (The giant dinosaurs) [cough] ၼႂ်းပၢၼ် Triassic ၶႃႈ။
 background-noise-example-3 = တူဝ်သတ်းလူင် ၻႆၢႇၼူဝ်ႇသေႃး [cough] ၼႂ်းပၢၼ်Triassic ၶႃႈ။
-background-noise-example-4 = [Crackle] တူဝ်သတ်းယၵ်ႉလူင် ၻႆၢႇၼူဝ်ႇသေႃး ၶွင် [crackle] -riassic ၶႃႈ။
+background-noise-example-4 = တူဝ်သတ်းလူင် ၻႆၢႇၼူဝ်ႇသေႃး ၼႂ်းပၢၼ် Triassi-. (သဵင်တတ်းႁၢႆ)
 background-noise-tip-1 = [interrupted by background noise]
 background-noise-tip-2 = [Part of the text can’t be heard]
 background-voices-explanation = မီးသဵင်ပိုၼ်ႉလင်ဢိတ်းၼိုင်ႈၵေႃႈ ဢမ်ႇပဵၼ်သင် ၵူၺ်းၵႃႈ သင်ဝႃႈ လႆႈငိၼ်းတၢင်ႉၵေႃႉလၢတ်ႈၵႂၢမ်း ဢၼ်ပႅၵ်ႇပိူင်ႈၵၼ်ၼႆၸိုင် ထုၵ်ႇလီပၢႆႇပႅတ်ႈသဵင်ဢတ်းၼၼ်ႉယူႇ။ ၵမ်ႈၼမ်တႄႉ လွင်ႈၼႆႉၵႆႉမီး မိူဝ်ႈပိုတ်ႇတီႇဝီႇ (TV) ဝႆႉ ဢမ်ႇၼၼ် မိူဝ်ႈမီးၵူၼ်းတိုၵ်ႉလၢတ်ႈၵႂၢမ်းတေႃႇၵၼ် ဝႆႉတီႈႁိမ်းႁွမ်းၼၼ်ႉယဝ်ႉ။
@@ -102,7 +102,7 @@ adding-sentences-subheader-punctuation-explanation = ၶိူင်ႈမၢႆ
 adding-sentences-subheader-special-characters = တူဝ်လိၵ်ႈၶိုၵ်ႉတွၼ်း လႄႈ တူဝ်လိၵ်ႈၽႃႇသႃႇၼွၵ်ႈမိူင်း
 adding-sentences-subheader-special-characters-explanation-1 = တူဝ်လိၵ်ႈၸိူဝ်းၼၼ်ႉ လူဝ်ႇလႆႈပဵၼ် တူဝ်လိၵ်ႈဢၼ်ၸႂ်ႉတိုဝ်းလႆႈတႅတ်ႈထႅတ်ႈ ၼႂ်းၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈ ဢၼ်တိုၵ်ႉဢတ်းသဵင်ယူႇၼၼ်ႉၶႃႈ။ မိူၼ်ၼင်ႇ, တူဝ်လိၵ်ႈ “ж” ၼၼ်ႉ ပဵၼ်တူဝ်လိၵ်ႈၼႂ်းတူဝ်လိၵ်ႈရတ်ႉသျႃးၵူၺ်း သေ တေဢမ်ႇယၢမ်ႈၸႂ်ႉၼႂ်းၽႃႇသႃႇဢိင်းၵလဵတ်ႈသေပွၵ်ႈ၊ ၵွပ်ႈၼၼ် မၼ်းဢမ်ႇထုၵ်ႇလီမီးၼႂ်းၶေႃႈၵႂၢမ်းၽႃႇသႃႇဢိင်းၵလဵတ်ႈၶႃႈ။
 adding-sentences-subheader-special-characters-explanation-2 = ၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈတင်းလၢႆ ၸၢင်ႈမီးလၵ်းၵၢၼ်ၵူတ်ႇထတ်း ႁင်းၽႂ်မၼ်း တင်း ၶေႃႈမၵ်းၶၼ်ႈဢၼ်လူဝ်ႇထႅင်ႈ မိူဝ်ႈပိၼ်ႇၽႃႇသႃႇပိုၼ်ႉတီႈၼၼ်ႉယဝ်ႉ။ သင်ဝႃႈ ပႆႇမီးၾၢႆႊလ်ၵူတ်ႇထတ်း တႅတ်ႈထႅတ်ႈ တွၼ်ႈတႃႇၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈလႂ်လွင်ႈတၢင်းၼိုင်ႈၼႆ၊ လၵ်းၵၢၼ်ၶွင်ၽႃႇသႃႇဢိင်းၵလဵတ်ႈ တေပိုတ်ႇၼႄပၼ် တီႈၽူႈၶဝ်ႈႁူမ်ႈၸွႆႈထႅမ်တင်းမူတ်းယူႇၶႃႈ။
-adding-sentences-subheader-offensive-content = လွင်ႈတၢင်း ဢၼ်ဢမ်ႇၵိုင်ႇလႅပ်ႈ
+adding-sentences-subheader-offensive-content = ​​ၶေႃႈၵႂၢမ်ဢးမ်ႇၵိုင်ႇလႅပ်ႈ
 adding-sentences-subheader-offensive-content-explanation = သင်ဝႃႈ ၶေႃႈၵႂၢမ်းၼၼ်ႉ ဢမ်ႇၵိုင်ႇလႅပ်ႈ ဢမ်ႇၼၼ် ပၼ်တၢင်းတုမ်ႉတိူဝ်ႉၸႂ် - မိူၼ်ၼင်ႇ မီးၶေႃႈမုၼ်းဢၼ်လၢတ်ႈၼႄဢမ်ႇယဵၼ်ႇငႄႈ၊ ဢမ်ႇၼၼ် ၽိတ်းပိူင်တင်း ၶေႃႈၸီႉသင်ႇ တႃႇတူင်ႇဝူင်းၵူၼ်းၶဝ်ႈႁူမ်ႈ Community Participation Guidelines ႁဝ်းၶႃႈၼႆၸိုင် - ၸဝ်ႈၵဝ်ႇ ထုၵ်ႇလီပၢႆႇဢွၵ်ႇပႅတ်ႈထႅဝ်လိၵ်ႈၼၼ်ႉၶႃႈ။ လိူဝ်သေၼၼ်ႉ ၸဝ်ႈၵဝ်ႇၵေႃႈ ၸၢင်ႈၵပ်းသိုပ်ႇသူင်ႇလိၵ်ႈမႃးၸူးႁဝ်းၶႃႈ တီႈ commonvoice@mozilla.com တွၼ်ႈတႃႇပွင်ႇၶၢဝ်ႇလွင်ႈတၢင်းဢၼ်ၼႆႉထႅင်ႈလႆႈယူႇၶႃႈ။
 reviewing-sentences-explanation-1 = သင်ဝႃႈ ၶေႃႈၵႂၢမ်းၼၼ်ႉ ၶဝ်ႈပိူင်တၢင်း ၼင်ႇလၢတ်ႈမႃးပႃႈၼိူဝ်ၼႆႉၸိုင်၊ ၼဵၵ်းပုမ်ႇ "ၸႂ်ႈယဝ်ႉ" (Yes) ပၼ်ၶႃႈ။
 reviewing-sentences-explanation-2 = သင်ဝႃႈၶေႃႈၵႂၢမ်းၼၼ်ႉ ဢမ်ႇၶဝ်ႈပိူင်တၢင်း ၼင်ႇလၢတ်ႈမႃးပႃႈၼိူဝ်ၼႆႉၸိုင်၊ ၼဵၵ်းပုမ်ႇ "ဢမ်ႇၸႂ်ႈ" (No) ပၼ်ၶႃႈ။
@@ -124,7 +124,7 @@ what-makes-a-good-question-explanation-criteria-3 = ဢမ်ႇၸႂ်ႉတ�
 what-makes-a-good-question-tip = ၸဝ်ႈၵဝ်ႇ ထုၵ်ႇလီဝူၼ်ႉၶႆႈၸႂ်ပႃး ႁႂ်ႈမၼ်းမီးလွင်ႈၵပ်းၵၢႆႇတူဝ်ႈထိုင် တၢင်းႁၼ်ထိုင်  လႄႈ တွၼ်ႈၵၢၼ်ဢၼ်ပႅၵ်ႇပိူင်ႈၵၼ် တင်းၼမ်ၼၼ်ႉၶႃႈ။
 easy-to-understand = ပွင်ႇၸႂ်ငၢႆႈ
 easy-to-understand-explanation = လိူၵ်ႈၶေႃႈထၢမ် ဢၼ်ငၢႆႈငၢႆႈ ဢၼ်ၵူၼ်းၵူႈၵေႃႉပွင်ႇၸႂ်လႆႈငၢႆႈ၊ ဢမ်ႇဝႃႈတေပဵၼ်ၾိင်ႈငႄႈၾိင်ႈထုင်း ဢမ်ႇၼၼ် တၢင်းႁၼ်ထိုင် ၸိူင်ႉႁိုဝ်ၵေႃႈယဝ်ႉ။
-spelling-and-pronunciation = ၵၢၼ်ၵပ်းလေႃးၶေႃႈၵႂၢမ်း လႄႈမၢႆၶၼ်ႇလိၵ်ႈ
+spelling-and-pronunciation = ၵၢၼ်ၵပ်းလေႃးၶေႃႈၵႂၢမ်း လႄႈမၢႆၶၼ်ႈလိၵ်ႈ
 spelling-and-pronunciation-explanation = ၸႂ်ႉတိုဝ်း လွင်ႈၵပ်းလေႃးၶေႃႈၵႂၢမ်းလႄႈ လၢႆးတႅမ်ႈလိၵ်ႈႁႂ်ႈထုၵ်ႇမႅၼ်ႈလီ။
 length = တၢင်းယၢဝ်း
 length-explanation = ၶေႃႈထၢမ်ၼၼ်ႉ ထုၵ်ႇလီပဵၼ်ဢၼ်ၸၢင်ႈတွပ်ႇလႆႈ လူၺ်ႈၶေႃႈၵႂၢမ်း 2-3 ထႅဝ်ၵူၺ်း။
@@ -170,7 +170,7 @@ transcribe-the-audio-subheader-1-explanation-example-4 = လွင်ႈပႅ�
 transcribe-the-audio-subheader-2-explanation-1 = တူဝ်ၼပ်ႉ လႄႈၶိူင်ႈမၢႆၶိုၵ်ႉတွၼ်းၸိူဝ်းၼၼ်ႉ ထုၵ်ႇလီၵပ်းလေႃးဢွၵ်ႇပဵၼ်တူဝ်လိၵ်ႈၶေႃႈၵႂၢမ်း တႅၼ်းတၢင်ႇလွင်ႈၸႂ်ႉတိုဝ်းတူဝ်ၼပ်ႉ ဢမ်ႇၼၼ် ၶိူင်ႈမၢႆၶိုၵ်ႉတွၼ်းၶႃႈ။ တူဝ်ယၢင်ႇ -
 transcribe-the-audio-subheader-2-explanation-2 = ၶေႃႈၵႂၢမ်းယေႃႈၼၼ်ႉ ထုၵ်ႇလီတႅမ်ႈမၢႆဝႆႉ ၼင်ႇပိူင်ဢၼ်တႅမ်ႈၸႂ်ႉတိုဝ်းၵၼ် တီႈၼႂ်းၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈ၊ ႁႂ်ႈပိၼ်ႇၸွမ်းၼင်ႇပိူင်လိၵ်ႈတူဝ်ယႂ်ႇတူဝ်လဵၵ်ႉ ဢၼ်ပဵၼ်မၢႆမီႈမၼ်းၼၼ်ႉယဝ်ႉ။ ဢမ်ႇလူဝ်ႇတႅမ်ႈမၢႆဢွၵ်ႇပဵၼ် တူဝ်လိၵ်ႈသဵင်ဢွၵ်ႇမၼ်းၶႃႈ။ တူဝ်ယၢင်ႇ -
 # text wrapped in correct will be shown as green text in the UI
-transcribe-the-audio-subheader-2-example-1-correct = <correct>ထုၵ်ၢမႅၼ်ႈ</correct> ၵႆၵၼ်တင်းတီႈၼႆႈ ပၢၵ်ႇလၵ်း
+transcribe-the-audio-subheader-2-example-1-correct = <correct>ထုၵ်ႇမႅၼ်ႈ</correct> ၵႆၵၼ်တင်းတီႈၼႆႈ ပၢၵ်ႇလၵ်း
 # text wrapped in wrong will be shown as red text in the UI
 transcribe-the-audio-subheader-2-example-1-wrong = <wrong>ၽိတ်း</wrong>ၵႆၵၼ် 100 လၵ်းတင်းတီႈၼႆ [ၽိတ်းယွၼ်ႉဝႃႈမီးတူဝ်ၼပ်ႉ 100]
 # text wrapped in correct will be shown as green text in the UI, text wrapped in underline will be underlined in the UI

@@ -10,8 +10,8 @@ clips-with-count-pluralized =
         [one] <bold>{ $count }</bold> ieraksti
        *[other] <bold>{ $count }</bold> ierakstu
     }
-goal-help-recording = Jūs esat palīdzējuši Common Voice sasniegt <goalPercentage> </goalPercentage> no mūsu ikdienas ierakstīšanas mērķa – { $goalValue }.
-goal-help-validation = Jūs esat palīdzējuši Common Voice sasniegt <goalPercentage> </goalPercentage> no mūsu ikdienas pārbaudīšanas mērķa – { $goalValue }.
+goal-help-recording = Tu palīdzēji Common Voice sasniegt <goalPercentage> </goalPercentage> no mūsu ikdienas ierakstīšanas mērķa – { $goalValue }.
+goal-help-validation = Tu palīdzēji Common Voice sasniegt <goalPercentage> </goalPercentage> no mūsu ikdienas pārbaudīšanas mērķa – { $goalValue }.
 contribute-more =
     { $count ->
         [zero] Vai esat gatavi vēl { $count }?
@@ -25,9 +25,9 @@ speak-loading-error =
     Mēs nevarējām iegūt nevienu teikumu ierunāšanai.
     Lūgums nedaudz vēlāk mēģināt vēlreiz.
 record-button-label = Ierakstiet savu balsi
-share-title-new = <bold> Palīdziet mums </bold> atrast vairāk balsu
-keep-track-profile = Sekojiet līdzi progresam, izmantojot profilu
-login-to-get-started = Piesakieties vai reģistrējieties, lai sāktu
+share-title-new = <bold>Palīdzi mums</bold> atrast vairāk balsu
+keep-track-profile = Seko līdzi virzībai ar profilu
+login-to-get-started = Jāpiesakās vai jāreģistrējas, lai uzsāktu
 target-segment-first-card = Jūs sniedzat ieguldījumu mūsu pirmajā mērķa segmentā
 target-segment-generic-card = Jūs sniedzat ieguldījumu mērķa segmentā
 target-segment-first-banner = Palīdziet izveidot Common Voice pirmo mērķa segmentu { $locale } valodā
@@ -46,7 +46,7 @@ submit-form-action = Iesniegt
 ## Reporting
 
 report = Ziņot
-report-title = Iesniedziet ziņojumu
+report-title = Iesniegt ziņojumu
 report-ask = Kādas problēmas jums rodas ar šo teikumu?
 report-offensive-language = Aizvainojoša valoda
 report-offensive-language-detail = Teikuma valoda ir necienīga vai aizskaroša.

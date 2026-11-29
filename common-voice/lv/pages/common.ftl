@@ -12,10 +12,13 @@ abq = Abazīnu
 ace = Ačeņja
 ady = Adighe
 af = Afrikāņu
+aii = Suretu
 ajg = Adja
 aln = Gheg Albanian
+alt = Dienvidaltaju
 am = Amhāru
 an = Aragonese
+apc = Levantiešu arābu
 ar = Arābu
 arn = Mapudungun
 as = Asāmiešu
@@ -36,11 +39,14 @@ be = Baltkrievu
 beb = Bamvele
 bew = Betawi
 bfd = Bafut
+bfq = Badaga
 bft = Balti
 bg = Bulgāru
 bgp = Austrumbaloči
+bin = Edo
 bkh = Bakoko
 bkm = Kom
+blk = Pa'O
 bm = Bambara
 bn = Bengāļu
 bnm = Batanga
@@ -89,8 +95,10 @@ dsb = Lejassorbu
 dua = Duala
 dv = Divehu
 dyu = Diula
+dz = Dzongke
 ebr = Ebrie
 ee = Ewe
+efk = Efik
 eko = Ekoti
 el = Grieķu
 en = Angļu
@@ -114,6 +122,7 @@ fuf = Pular Guinea
 fy-NL = Frīzu
 ga-IE = Īru
 gaa = Ga
+gcf = Martinikas kreolu
 gej = Mina
 ggg = Gurgula
 gid = Guidar
@@ -175,7 +184,9 @@ kcn = Nubi
 kdh = Kotokoli
 khw = Khowar
 ki = Kikujiešu
+kjh = Hakas
 kk = Kazaku
+kl = Kalallisut
 kln = Kalenjin
 kls = Kalasha
 km = Khmeru
@@ -184,6 +195,7 @@ kn = Kannadu
 knn = Konkani (Devanagari)
 ko = Korejiešu
 koo = Konzo
+kpo = Ikposso
 kpv = Komi-Zīriju
 krc = Karachay-Balkar
 ks = Kašmiru
@@ -194,12 +206,15 @@ kw = Kornvolu
 kxp = Wadiyara Koli
 ky = Kirgīzu
 kzi = Kelabit
+la = Latīņu
 laj = Lango
 lb = Luksemburgas
 led = Lendu
 leu = Kara
+lez = Lezgi
 lg = Luganda
 lij = Ligūru
+lir = Kolokva
 lke = Kenyi
 lld = Ladin
 ln = Lingalas
@@ -236,6 +251,7 @@ ml = Malajaliešu
 mmc = Michoacán Mazahua
 mn = Mongoļu
 mni = Meetei Lon
+mnw = Mon
 mos = Mossi
 mqh = Tlazoyaltepec Mixtec
 mr = Marahthu
@@ -247,11 +263,13 @@ msi = Sabah Malay
 mt = Maltiešu
 mua = Mundang
 mug = Musgum
+mui = Musi
 mve = Pakistani Marwari
 mvy = Indus Kohistani
 mxu = Mada
 my = Birmiešu
 myv = Erzya
+mzn = Mazandarani
 nan-tw = Taivānas (Minnan)
 nb-NO = Norvēģijas bukmolu
 ncx = Centrālā Puebla Nahuatl
@@ -272,6 +290,7 @@ nqo = NKo
 nr = Isindebele (dienvidi)
 nso = Ziemeļsoto
 ny = Činjanja
+nyb = Ņagbo
 nyn = Runjankole
 nyu = Nyungwe
 oc = Oksitāņu
@@ -293,6 +312,7 @@ pl = Poļu
 plk = Kohistani Shina
 pne = Western Penan
 prq = Asheninka Perene
+prs = Darē
 ps = Pashto
 pt = Portugāļu
 pua = Rietumu augstiene Purepecha
@@ -317,6 +337,7 @@ qxt = Quechua Pasco Santa Ana de Tusi
 qxu = Quechua Arequipa-La Unión
 qxw = Quechua Jauja Wanka
 rif = Tarifit
+rki = Rakhaina
 rm-sursilv = Romansh Sursilvan
 rm-vallader = Romansh Vallader
 rn = Kirundi
@@ -329,6 +350,7 @@ rw = Kiņaruandu
 rwm = Amba
 sah = Jakutu
 sat = Santali (Ol Chiki)
+sba = Ngambaju
 sbn = Sindhi Bhili
 sc = Sardīniešu
 scl = Shina
@@ -339,6 +361,7 @@ sdh = Dienvidu kurdu
 sdo = Serian Bidayuh
 seh = Sena
 sei = Seri
+sg = Sango
 shi = Shilha
 shn = Shan
 si = Sinhala
@@ -358,6 +381,7 @@ su = Sundiešu
 sv-SE = Zviedru
 sva = Svan
 sw = Svahili
+swb = Shimaore
 syr = Sīriešu
 szy = Sakizaya
 ta = Tamilu
@@ -369,6 +393,7 @@ tg = Tadžiku
 th = Taizemiešu
 ti = Tigrajiešu
 tig = Tigru
+tiv = Tiv
 tk = Turkmēņu
 tl = Tagalogu
 tli = Tlingit
@@ -384,6 +409,7 @@ tt = Tatāru
 ttj = Rutoro
 tui = Tupuri
 tum = Tumbuka
+tuq = Tudaga
 tvu = Tunen
 tw = Twi
 ty = Taitiešu
@@ -396,11 +422,13 @@ uk = Ukraiņu
 ukv = Kuku
 ur = Urdu
 ush = Ushojo
+usp = Uspanteko
 uz = Uzbeku
 var = Huarijio
 ve = Tshivenda
 vec = Venēciešu
 vi = Vjetnamiešu
+vls = Rietumflāmu
 vmw = Emakhuwa
 vot = Votisku
 wbl = Wakhi
@@ -439,19 +467,19 @@ cookies = Sīkdatnes
 faq = BUJ
 documentation = Dokumentācija
 content-license-text = Saturs licencēts ar <licenseLink>Creative Commons licenci</licenseLink>
-share-title = Palīdziet mums atrast citus, kas varētu ierakstīt savu balsi!
-share-text = Palīdziet iekārtām saprast latviešu valodu, ierakstiet savu balsi vai pārbaudiet savāktos ierakstus { $link }
+share-title = Pievienojies mūsu kopienai
+share-text = Palīdzi iemācīt iekārtām, kā runā cilvēki, ziedo savu balsi { $link }
 link-copied = Saite kopēta
 back-top = Atpakaļ uz augšu
 logout = Beigt darbu
-donate = Ziedo
+donate = Ziedot
 stayintouch = Mēs Mozilla veidojam kopienu balss tehnoloģiju jomā. Mēs vēlētos uzturēt kontaktus ar jums, lai informētu jūs par jaunumiem un iegūtu informāciju, kā jūs lietojat šeit pieejamās datu kopas.
 privacy-info = Mēs apsolām rīkoties ar jūsu informāciju uzmanīgi. Lasiet vairāk mūsu <privacyLink>privātuma paziņojumā</privacyLink>.
 return-to-cv = Atgriezties pie Common Voice
 email-input =
-    .label = E-pasts
+    .label = E-pasta adrese
 loading = Ielāde...
-email-opt-in-info = Es vēlos saņemt e-pasta ziņojumus, piemēram, mērķa atgādinājumus, progresa atjauninājumus un informatīvos biļetenus par šo projektu.
+email-opt-in-info = Es vēlos saņemt e-pasta ziņojumus, piemēram, mērķa atgādinājumus, virzības atjauninājumus un biļetenus par Common Voice.
 email-opt-in-info-title = Pievienoties Common Voice ziņojumiem e-pastā
 email-opt-in-info-sub-with-challenge = Saņemiet e-pastus par sacensībām vai pasākumiem, atgādinājumus par mērķiem, jaunumus un ziņas no Common Voice
 email-opt-in-privacy-v2 = Piekrītot saņemt e-pasta ziņojumus tiek apliecināts, ka Mozilla apstrādās tos tā, kā tas ir izskaidrots Mozilla <privacyLink>privātuma pamatnostādnēs<privacyLink>.
@@ -483,9 +511,38 @@ localization-select =
 # Main text for MDC announcement. Text wrapped in <strong></strong> will be rendered with bold font
 announcement-mdc-text = <strong>Jaunās Common Voice datu kopas</strong> tagad ir pieejamas lejupielādei tikai mūsu platformā Mozilla Data Collective. Pievienojieties, lai piekļūtu vairāk nekā 300 globālām datu kopām, ko izveidojusi kopiena un ko tā izveidojusi kopienas vajadzībām.
 # Button text for MDC announcement
-announcement-mdc-button-text = Pievienojieties Mozilla datu kolektīvam
+announcement-mdc-button-text = Pievienojies Mozilla Data Collective
 # Aria text for button which opens MDC on a new page
 announcement-mdc-button-aria-text = Atveras jaunā cilnē
+
+## Release Delay Announcement
+
+# Text wrapped in <mdcLink></mdcLink> will be rendered as an external link to Mozilla Data Collective
+announcement-release-delay =
+    Dārgā kopiena!
+    Mēs pašlaik strādājam pie laidiena. Mēs paredzam, ka tas tiks pakāpeniski izlaists tuvākajās dienās <mdcLink>Mozilla Data Collective</mdcLink>.
+
+## Release Announcement
+
+# Text wrapped in <mdcLink></mdcLink> will be rendered as an external link to Mozilla Data Collective
+announcement-release =
+    Dārgā kopiena!
+    Jaunais laidiens tagad ir pilnībā pieejams <mdcLink>Mozilla Data Collective</mdcLink>. Pievienojies, lai piekļūtu vairāk nekā 500 vispasaules datu kopām, ko kopiena izveidojusi kopienai.
+
+## Pre-Release Announcement (dates TBD)
+
+# Text wrapped in <cvDatasheetsLink></cvDatasheetsLink> will be rendered as an external link to the cv-datasheets GitHub repo
+announcement-pre-release =
+    Dārgā kopiena!
+    
+    Tuvojas laidiens. Lūgums pārbaudīt un transkribēt, kā arī apmeklēt <cvDatasheetsLink>cv-datasheets</cvDatasheetsLink>, lai atjauninātu savu datu lapu.
+
+## Release Commencing
+
+# Text wrapped in <mdcLink></mdcLink> will be rendered as an external link to Mozilla Data Collective
+announcement-release-commencing =
+    Dārgā kopiena!
+    Esam sasnieguši laidiena beigu datumu un apkopojam datu kopas. Jaunais laidiens pēc pāris dienām būs pieejams <mdcLink>Mozilla Data Collective</mdcLink>.
 
 ## Downtime Announcements
 

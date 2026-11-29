@@ -39,6 +39,7 @@ not-found-page-content = 找不到您尋找的頁面。
 accept-privacy-and-terms = 我同意 Common Voice 的<termsLink>使用條款</termsLink>與<privacyLink>隱私權公告</privacyLink>
 # Locales-Variants
 ms-MY = Bahasa Melayu 馬來語
+ts-MZ = 昌加納語
 
 ## Language search component
 
@@ -46,3 +47,9 @@ language-search-placeholder = 撨濟一个語言…
 language-search-aria-label = 撨濟一个語言
 language-search-label = 干焦改變資料集的貢獻語言
 language-search-no-results = 無揣著語言
+
+## Transcription Player Controls - Keyboard Shortcuts
+
+# Player control shortcut to go forwards 5 seconds: pressed with Ctrl/Cmd
+player-skip-forward-shortcut = 9
+player-skip-forward-shortcut-key = Ctrl / Cmd + 9

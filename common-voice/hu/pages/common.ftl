@@ -75,6 +75,7 @@ gu-IN = Gudzsaráti
 guc = Wayúunaiki
 gv = Manx
 ha = Hausza
+hch = Vicsol
 he = Héber
 hi = Hindi
 hil = Hiligaynon
@@ -109,6 +110,7 @@ kpv = Komi-zürjén
 ks = Kasmíri
 kw = Cornwalli
 ky = Kirgiz
+la = Latin
 lb = Luxemburgi
 lg = Luganda
 lij = Ligur
@@ -120,6 +122,7 @@ lv = Lett
 lzz = Láz
 mai = Maithili
 mdf = Moksa
+meh = Yucuhiti mixték
 mg = Malgas
 mhr = Mezei mari
 mk = Macedón
@@ -127,6 +130,7 @@ ml = Malajálam
 mn = Mongol
 mni = Manipuri
 mos = Moszi
+mqh = Tlazoyaltepeci mixték
 mr = Maráthi
 mrj = Hegyi mari
 ms = Maláj
@@ -172,6 +176,7 @@ qwa = Kecsua, Corongo Ancash
 qws = Kecsua, Sihuas Ancash
 qxa = Kecsua, Chiquián
 qxp = Puno kecsua
+qxq = Kaskái
 qxt = Kecsua, Pasco Santa Ana de Tusi
 qxu = Kecsua, Arequipa-La Unión
 qxw = Kecsua, Jauja Wanka
@@ -323,6 +328,11 @@ announcement-pre-release = Tisztelt közösség, közeledik a megjelenés ideje.
 
 # Text wrapped in <mdcLink></mdcLink> will be rendered as an external link to Mozilla Data Collective
 announcement-release-commencing = Tisztelt közösség, elértük a kiadás záró dátumát, ezért csomagoljuk az adatkészleteket. Az új kiadás pár napon belül elérhető lesz a <mdcLink>Mozilla Data Collective</mdcLink> oldalon.
+
+## Downtime Announcements
+
+# Generic scheduled downtime for next Sunday early hours
+announcement-scheduled-downtime = Tisztelt közösség, rendszerünk optimalizálása érdekében rövid leállási időszakokat ütemezünk, általában néhány órán belül. A következő leállási időszak most vasárnap elején lesz. Lépjen kapcsolatba velünk a Matrixon, ha problémába ütközik.
 
 ## Common Language/Dataset Selector & SearchBox Related
 

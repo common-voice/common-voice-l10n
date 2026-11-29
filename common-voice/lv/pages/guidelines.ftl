@@ -27,7 +27,7 @@ varying-pronunciations-explanation-2 = No otras puses, ja izruna ir nepareiza va
 varying-pronunciations-example = Man garšo mērce un desa.
 varying-pronunciations-tip-1 = [Dažādās Latvijas malās "mērce" izrunā dažādi, visas izrunas ir pareizas]
 varying-pronunciations-tip-2 = [Arī vārdu "desa" dažādi cilvēki izrunā dažādi]
-offensive-content-explanation = Teikumi tiek pārbaudīti, izmantojot brīvprātīgo labākos nodomus, taču šis process nav ideāls. Ja redzat vai dzirdat teikumu, kas jūs aizvaino vai satrauc, piemēram, tāpēc, ka tas pārkāpj mūsu <participationGuidelines>kopienas līdzdalības vadlīnijas</participationGuidelines>, lūdzu, izmantojiet karodziņa pogu lietotāja saskarnē. Varat arī sazināties ar mums, izmantojot e-pasta adresi <emailFragment>commonvoice@mozilla.com</emailFragment>.
+offensive-content-explanation = Teikumi tiek izvērtēti ar kopienas satura pārraudzību, tomēr tā nav nevainojama. Ja redzi vai dzirdi teikumu, kas aizskar vai satrauc, piemēram, jo tas pārkāpj mūsu <participationGuidelines>kopienas līdzdalības vadlīnijas</participationGuidelines>, lūgums saskarnē izmantot karoga pogu. Vari vērsties pie mums arī caur <emailFragment>commonvoice@mozilla.com</emailFragment>.
 misreadings-explanation-1 = Ir svarīgi pareizi izlasīt katru vārdu. Klausoties ļoti rūpīgi jāpārbauda, kā ierakstītais ir tieši tas, kas prasīts; jānoraida, ja ierunātāji ir pievienojuši vai izlaiduši kādu vārdu vai ja divi vārdi ir samainīti vietām.
 misreadings-explanation-2 = Biežāk sastopamās kļūdas:
 misreadings-explanation-3 = Norauts vārda sākums, piemēram, "an garšo desa"
@@ -70,8 +70,8 @@ sentence-domain = Teikuma joma
 
 public-domain-explanation-1 = Ir ļoti svarīgi, lai visi teikumi būtu <publicDomain>publiskais domēns</publicDomain> (<cc0>cc0</cc0>), jo Common Voice datu kopa tiek izlaista ar cc0 licenci. Augšupielādējiet teikumu tikai tad, ja esat pārliecināts par tā publiskumu, un vienmēr iekļaujiet atsauci uz avotu.
 public-domain-explanation-2 = Labākie teikumi noderīga runas atpazīšanas rīka izveidei ir sarunvaloda, mūsdienīga valoda. Dažas ierosinājumi, kas palīdzēs veidot teikumus, ir:
-public-domain-explanation-3 = Izveidojiet mūsdienīgus sarunvalodas teikumus pats vai kopā ar draugiem vai valodu kopienu, piemēram, rīkojot “rakstīšanas maratonu”
-public-domain-explanation-4 = Sazinieties ar autoriem, dramaturgiem vai scenāristiem un jautājiet, vai viņi būtu gatavi nodot nelielu daļu no saviem darbiem publiskajā īpašumā. Teikumus var publicēt alfabētiskā secībā, lai tas netraucētu kādiem darba autora mērķiem.
+public-domain-explanation-3 = Izveido mūsdienīgus sarunvalodas teikumus pati/s vai kopā ar draugiem vai valodas kopienu, piemēram, rīkojot “rakstīšanas maratonu”
+public-domain-explanation-4 = Sazinies ar autoriem, dramaturgiem vai scenāristiem un jautā, vai viņi būtu gatavi nodot nelielu daļu no saviem darbiem publiskajā īpašumā
 public-domain-explanation-5 = Meklējiet tekstu, uz kuru autortiesības vairs neattiecas, piemēram, vairums grāmatu, kas izdotas pirms 1920. gada, šobrīd ir brīvi pieejamas ikvienam.
 public-domain-explanation-6 = Sazinieties ar valdībām, pašvaldībām, bezpeļņas organizācijām vai plašsaziņas līdzekļu organizācijām, lai noskaidrotu, vai kāda daļa no to tīmekļa zinām, ziņojumiem, atskaitēm vai citam saturam varētu būt nodots sabiedrības lietošanā.
 citing-sentences-explanation-1 = Ir svarīgi iekļaut atsauces, lai mēs varētu pārbaudīt, vai teikumi ir publiski pieejami un netiek piemēroti kādi autortiesību ierobežojumi.
@@ -99,13 +99,13 @@ adding-sentences-subheader-punctuation = Pieturzīmes
 adding-sentences-subheader-punctuation-explanation = Speciālie simboli un pieturzīmes jāiekļauj tikai tad, ja tas ir absolūti nepieciešams. Piemēram, apostrofs ir iekļauts tādos angļu valodas vārdos kā “don't” un “we're”, un tas ir jāiekļauj avota tekstā, taču maz ticams, ka jums kādreiz būs nepieciešami simboli, piemēram, “@” vai “#”. Latviešu valodā jāmēģina atbrīvoties no visām pieturzīmēm un speciālajiem simboliem, kas nav nepieciešami, piemēram, no domuzīmēm.
 adding-sentences-subheader-special-characters = Citu valodu burti
 adding-sentences-subheader-special-characters-explanation-1 = Burtiem ir jābūt derīgiem valodā, kurā runā. Piemēram, “ж” ir burts krievu alfabētā, taču tas nekad netiek lietots latviešu valodā, tāpēc tas nekad nedrīkst būt latviešu valodas teikumu tekstā.
-adding-sentences-subheader-special-characters-explanation-2 = Valodām var būt savi validācijas noteikumi ar papildu prasībām, kad tās tiek lokalizētas. Ja valodai nav konkrēta validācijas faila, tiks izmantoti vispārīgi angļu valodas noteikumi.
+adding-sentences-subheader-special-characters-explanation-2 = Valodām var būt savi apstiprināšanas noteikumi ar papildu prasībām, kad tās tiek lokalizētas. Ja valodai nav noteiktas apstiprināšanas datnes, tiks rādīti vispārīgi angļu valodas noteikumi.
 adding-sentences-subheader-offensive-content = Aizskarošs saturs
 adding-sentences-subheader-offensive-content-explanation = Ja teikums ir aizskarošs vai satraucošs, piemēram, necenzēts saturs vai citi mūsu <communityGuidelines>kopienas līdzdalības vadlīniju</communityGuidelines> pārkāpumi, jums teikums ir jānoraida. Varat arī sazināties ar mums, rakstot uz e-pasta adresi <emailFragment>commonvoice@mozilla.com</emailFragment>, lai palīdzētu ātrāk risināt šādas problēmas.
 reviewing-sentences-explanation-1 = Ja teikums atbilst iepriekš minētajiem kritērijiem, noklikšķiniet uz pogas "Jā".
 reviewing-sentences-explanation-2 = Ja teikums neatbilst iepriekš minētajiem kritērijiem, noklikšķiniet uz pogas "Nē".
 reviewing-sentences-explanation-3 = Ja neesat pārliecināts par teikumu, varat to izlaist un pāriet uz nākamo.
-reviewing-sentences-explanation-4 = Ja visi teikumi jau ir pārbaudīti, lūdzu, palīdziet mums savākt jaunus teikumus!
+reviewing-sentences-explanation-4 = Ja visi teikumi jau ir pārbaudīti, lūgums palīdzēt mums ievākt jaunus teikumus.
 domain-explanation = Joma attiecas uz teikuma saturu. Jūs varat izvēlēties vienu no:
 
 ## Question collection ids
@@ -121,7 +121,7 @@ what-makes-a-good-question-explanation-criteria-2 = Būt aktuālam jebkuram cilv
 what-makes-a-good-question-explanation-criteria-3 = Nelietot un nemudināt uz aizskarošu valodu
 what-makes-a-good-question-tip = Apsveriet vai jautājums varētu attiekties uz vairākiem kontekstiem vai jomām.
 easy-to-understand = Viegli saprotams
-easy-to-understand-explanation = Izvēlieties vienkāršus jautājumus, ko viegli saprast ikvienam neatkarīgi no pieredzes vai konteksta.
+easy-to-understand-explanation = Izvēlies vienkāršus jautājumus, ko ikvienam ir viegli saprast neatkarīgi no pieredzes vai konteksta!
 spelling-and-pronunciation = Pareizrakstība un pieturzīmes
 spelling-and-pronunciation-explanation = Izmantojiet pareizu pareizrakstību un gramatiku.
 length = Garums
@@ -138,7 +138,7 @@ offensive-content-sensitive-information-explanation-explanation-2 = Jautājumi, 
 offensive-content-sensitive-information-explanation-explanation-3 = Jautājumi, kas kādam varētu likt izpaust jūtīgas, iespējami aizkaitinošas atbildes
 example-questions-subheader = Jautājumu piemēri
 example-questions-explanation-1 = Šajā lapā varat atrast <examplePromptsLink>120 jautājumu piemērus.</examplePromptsLink>
-example-questions-explanation-2 = Ja vēlaties pievienot lielāku jautājumu kopu, to var <githubLink>izdarīt mūsu GitHub</githubLink> vai sūtot epastu uz <emailFragment>commonvoice@mozilla.com.</emailFragment>
+example-questions-explanation-2 = Ja vēlies iesniegt lielāku jautājumu kopu, to var <githubLink>izdarīt mūsu GitHub</githubLink> vai sūtot e-pastā uz <emailFragment>commonvoice@mozilla.com.</emailFragment>
 
 ## Spontaneous Speech sidebar content
 
@@ -160,7 +160,7 @@ transcribe-the-audio-subheader-2 = Skaitļi un saīsinājumi
 transcribe-the-audio-subheader-3 = Īpašas birkas
 transcribe-the-audio-subheader-4 = Vārdu segmenti, kļūdaini sākti vārdi, atkārtoti vārdi
 transcribe-the-audio-subheader-5 = Gramatiskās kļūdas un sarunvalodas vārdi
-transcribe-the-audio-subheader-1-explanation = Kopumā vajadzētu pierakstīt visu, ko dzirdi. Tas ietver:
+transcribe-the-audio-subheader-1-explanation = Kopumā vajadzētu pierakstīt visu, kas ir dzirdams. Tas ietver:
 transcribe-the-audio-subheader-1-explanation-example-1 = Sarežģītu vārdu, tostarp vilcināšanās un atkārtojumu, pierakstīšana
 transcribe-the-audio-subheader-1-explanation-example-2 = Trokšņu, piemēram, klepus vai smiešanās, marķēšana
 transcribe-the-audio-subheader-1-explanation-example-3 = Būtiska trokšņa piesārņojuma, piemēram, fona pļāpāšanas vai automašīnu signālu, marķēšana
@@ -207,10 +207,10 @@ transcribe-the-audio-subheader-5-explanation-2 = Runātāji var lietot sarunvalo
 
 ## Review the Transcription
 
-review-the-transcription = Pārskatiet transkripciju
+review-the-transcription = Pārskatīt transkripciju
 review-the-transcription-subheader = Vispārīgi norādījumi
-review-the-transcription-explanation-1 = Kopumā mēs iesakām, lai persona, kas pārbauda transkripciju, nebūtu tā pati persona, kas veica oriģinālo transkripciju. Ir ļoti grūti pašam pārbaudīt savu darbu! Vairāku recenzēšanas līniju esamība var palīdzēt uzlabot kvalitātes nodrošināšanu un mazināt aizspriedumus un problēmas.
-review-the-transcription-explanation-2 = Lai pārbaudītu transkripcijas precizitāti, pārskatiet iepriekš minētās transkripcijas vadlīnijas. Varat veikt labojumus un iesniegt tos.
+review-the-transcription-explanation-1 = Kopumā mēs iesakām, ka cilvēks, kas pārbauda transkripciju, nebūtu tas pats cilvēks, kas veica sākotnējo pierakstīšanu. Ir ļoti grūti pašam pārbaudīt savu darbu. Vairāku izskatīšanas līniju esamība var palīdzēt uzlabot kvalitātes nodrošināšanu un mazināt aizspriedumus un nepilnības.
+review-the-transcription-explanation-2 = Pārskati augstāk esošās transkripcijas vadlīnijas, lai pārliecinātos, ka transkripcija ir pareiza. Ir iespējams veikt labojumus un iesniegt tos.
 review-the-transcription-explanation-3 = Atkal jūs varat atzīmēt saturu, kas ir aizskarošs, kaitīgs vai citādi satraucošs, un tas tiks noņemts no jūsu pieredzes, līdz Common Voice komanda to pārskatīs un veiks tālāku izmeklēšanu.
 
 ## Code-Switching
@@ -229,7 +229,7 @@ code-switching-types-subheader = Kāda veida jautājumus pievienot?
 code-switching-use-bilingual-prompts-header = Izmantojiet divvalodu uzvednes
 code-switching-use-bilingual-prompts-explanation = Izmantojiet divvalodu uzdevumus, iekļaujot abas valodas savā jautājumā: Piemērs:
 code-switching-use-bilingual-prompts-explanation-example = “¿Qué te dijo tu mamá when you got home that day?”
-code-switching-ask-bilingual-contexts-header = Jautājiet par divvalodu kontekstiem
+code-switching-ask-bilingual-contexts-header = Vaicāt par divvalodu kontekstiem
 code-switching-ask-bilingual-contexts-explanation = Izmantojiet situācijas, kurās bieži tiek lietotas abas valodas (piemēram, mājās, skolā, kopienas pasākumos). Piemērs:
 code-switching-ask-bilingual-contexts-explanation-example = "Kad jūs runājat ar saviem brālēniem un māsīcām, vai jūs jaucat spāņu un angļu valodu?"
 code-switching-focus-emotional-header = Koncentrējieties uz emocionāliem vai svarīgiem brīžiem
@@ -238,7 +238,7 @@ code-switching-focus-emotional-explanation-example = "Pastāsti man, ko tavi vec
 code-switching-direct-quotes-header = Pieprasiet tiešus citātus vai atkārtojumus
 code-switching-direct-quotes-explanation = Mudiniet dalībniekus atkārtot, kā lietas patiesībā tika pateiktas. Piemērs:
 code-switching-direct-quotes-explanation-example = "Kādi bija tavi precīzi vārdi, kad to uzzināji?"
-code-switching-cultural-topics-header = Izvēlieties kultūras ziņā specifiskas tēmas
+code-switching-cultural-topics-header = Izvēlies kultūrai noteiktas tēmas
 code-switching-cultural-topics-explanation = Ēdiens, tradīcijas, svētki un ģimenes dinamika bieži vien mudina mainīt kodus.
 code-switching-cultural-topics-explanation-example = "Kā jūs raksturojat Dia de los Muertos kādam, kurš runā tikai angliski?"
 code-switching-informal-scenarios-header = Izpētiet neformālus scenārijus
@@ -263,7 +263,7 @@ code-switching-review-offensive-content = <bold>Aizskarošs saturs vai sensitīv
 code-switching-answer-header = Aizvainojošs saturs vai sensitīva informācija
 code-switching-review-no-1 = Jautājumi, kas varētu izvilināt personu identificējošu informāciju
 code-switching-review-no-2 = Jautājumi, kas var mudināt uz naida runu vai citiem aizspriedumiem vai aizvainojošiem uzskatiem
-code-switching-review-no-3 = Jautājumi, kas kādam varētu likt izpaust sensitīvu informāciju vai aizkaitinošu atbildi
+code-switching-review-no-3 = Jautājumi, kas kādam varētu likt izpaust jūtīgu informāciju vai izaicinošu atbildi
 # Answering a Question
 code-switching-answer-subheader = Uzdod uz jautājumu
 code-switching-answer-intro = Atbildot uz jautājumu, mērķis ir atbildēt dabiski — tāpat kā reālās dzīves sarunā. Mēs vēlamies aptvert, kā valodas faktiski sajaucas ikdienas runā.
@@ -271,7 +271,7 @@ code-switching-answer-bullet-1 = Padomājiet par reālās dzīves mirkļiem vai 
 code-switching-answer-bullet-2 = Iedomājieties, ka rakstāt īsziņu draugam vai stāstāt kādam stāstu.
 code-switching-answer-bullet-3 = Izmantojiet vārdus, kurus jūs faktiski lietotu, pat ja tie ir aizgūti vai jaukti
 code-switching-answer-bullet-4 = Nav viena “ideāla” veida, kā atbildēt
-code-switching-authentic-header = Atbildiet dabiski un autentiski
+code-switching-authentic-header = Atbildi dabiski un nesamāksloti
 code-switching-authentic-speak = <bold>Runājiet tā, kā jūs runātu ar draugiem vai ģimeni.</bold> Ja reālajā dzīvē jaucat valodas, dariet to pašu šeit. Piemērs:
 code-switching-authentic-speak-example = "Es viņai teicu, ka nevaru iet, bet viņa atbildēja: "Labāk nāc!""
 code-switching-use-both-languages = <bold>Izmantojiet abas valodas, ja jūs to parasti tā teiktu.</bold> Pat tikai viena vai divu vārdu maiņa ir noderīga. Piemērs:

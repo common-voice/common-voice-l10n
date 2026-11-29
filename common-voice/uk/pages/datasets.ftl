@@ -1,13 +1,20 @@
 ## Datasets Page
 
 datasets-heading = Набори даних
-datasets-headline = Ми створюємо багатомовний набір даних із відкритим вихідним кодом, який може використовувати будь-хто для підготовки додатків з підтримкою мовлення.
+datasets-headline = Ми створюємо багатомовний відкритий набір голосових даних для навчання застосунків з підтримкою мовлення.
 datasets-positioning =
     Ми вважаємо, що великі, загальнодоступні набори голосових даних сприятимуть інноваціям і здоровій комерційній конкуренції в технології мовлення на основі машинного навчання.
     
     Багатомовний набір даних Common Voice вже є найбільшим загальнодоступним набором голосів у своєму роді, але він не єдиний.
     
     Розглядайте цю сторінку опорним вузлом для інших відкритих голосових наборів даних, а зі зростанням Common Voice — домівкою для наших оновлень.
+# New/upcoming datasets page headline
+datasets-headline-mdc = Відтепер набори даних Mozilla Common Voice доступні винятково на Mozilla Data Collective.
+# New/upcoming datasets page headline text
+datasets-positioning-mdc =
+    Починаючи з версії Common Voice 23.0, всі набори даних Common Voice доступні для завантаження винятково через Mozilla Data Collective!
+    
+    Ця сторінка слугує історичним архівом для попередніх версій наборів даних Mozilla Common Voice. Архівні випуски слід використовувати лише в певних дослідницьких сценаріях, а не для навчання, щоб поважати побажання тих, хто попросив виключити їхні внески.
 datasets-speech-bubble-content = Приголомшлива новина! Довільне говоріння вже на підході! Слідкуйте за оновленнями та не забудьте переглянути наш <discordLink>Discord</discordLink>, щоб бути в курсі оновлень.
 language = Мова
 download-dataset-header = Завантажити набір даних
@@ -76,7 +83,7 @@ donate-modal-explanation-1 = Розміщення наборів даних і �
 # Text in <bold></bold> will shown in bold
 donate-modal-explanation-2 = <bold>Якщо ви цінуєте відкриті та доступні дані – зробіть внесок сьогодні!</bold>
 data-download-singleword-title = Завантажте сегмент призначений для розпізнавання одного слова
-data-download-singleword-callout-v2 = Це сегмент, керований випадками використання, який містить дані для посилення розпізнавання вимовлених цифр та розпізнавання так / ні.
+data-download-singleword-callout-v2 = Це спеціалізований сегмент, який містить дані для поліпшення розпізнавання вимовлених цифр та визначення відповідей так / ні.
 data-download-button = Завантажити дані Common Voice
 data-download-yes = Так
 data-download-deny = Ні
@@ -94,7 +101,12 @@ release-version = Версія
 dataset-date = Дата
 license = Ліцензія: <licenseLink>{ $license }</licenseLink>
 license-mixed = Змішана
+# Support old genders in older datasets
+male = Чоловіча
+female = Жіноча
 # MENU ITEM TOOLTIPS
 download-contribute-menu-tooltip = Завантажте наші набори голосових даних
 # MENU ITEM ARIA LABELS
 download-contribute-menu-aria-label = Параметри завантаження для доступу до даних Common Voice
+datasets-show-more = Показати всі набори даних
+datasets-show-less = Показати найновіші набори даних

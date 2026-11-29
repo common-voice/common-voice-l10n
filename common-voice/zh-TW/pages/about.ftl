@@ -62,7 +62,7 @@ about-nav-playbook = 了解如何參與
 about-playbook-what-is-language = Common Voice 如何列出語言？
 about-playbook-what-is-language-content-1 = 不同領域對語言有不同的定義。對語音識別模型來說，Common Voice 建議您著重於「相互理解性」，或是「使用這種語言的人嘗試理解對方的話，他們是否真能相互理解？」
 about-playbook-what-is-language-content-2 = 我們想讓語音模型能夠更加包容不同的說話者，所以我們希望語音資料集能夠反映出各種多樣化的聲音。
-about-playbook-what-is-language-content-3 = 某些語言有許多不同的文法、詞彙、發音差異。因此，我們自 2022 年起<ctaLink>引入了「變體」的概念</ctaLink>。讓各社群能夠在完整的資料集中更精準地分辨出各種語言。
+about-playbook-what-is-language-content-3 = 某些語言有相當大的文法、詞彙、發音差異。因此，我們自 2022 年起<ctaLink>引入了「變體」的概念</ctaLink>。讓各社群能夠在完整的資料集中更精準地分辨出各種語言。
 
 ## How do I add a language
 
@@ -111,6 +111,7 @@ about-playbook-how-grow-language-content-4 = 社群網路
 about-playbook-how-grow-language-content-5 = 您可以使用社群媒體平台來散播訊息，分享貼文說明這件事為什麼重要，並且與其他討論語言權、語音 AI、科技偏見等議題的人聯繫。可參考這裡有關<campaignLink>舉辦社群活動的更多建議，以及許多您可以重複使用的內容</campaignLink>。
 about-playbook-how-grow-language-content-6 = 夥伴與合作網路
 about-playbook-how-grow-language-content-7 = 尋找其他關注此議題的人，可能是大學、語言學校、倡議團體、資料科學社群的成員。可以聯繫他們，並且向他們解釋為什麼、要如何參與。<outreachTemplates>請點擊此處參考我們的聯絡郵件範本</outreachTemplates>。
+about-playbook-how-grow-language-content-8-v2 = <strong>發揮創意</strong>您的語言社群可以走出自己的風格這幾點都只是一開始的小建議而已。請將您的社群頻道新增到 <communitiesLink>GitHub 上的COMMUNITIES.md 文件</communitiesLink>。
 
 ## How to validate
 

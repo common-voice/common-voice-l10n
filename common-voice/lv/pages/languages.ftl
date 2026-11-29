@@ -6,6 +6,7 @@ language-section-launched = Uzsākts
 language-section-launched-description = Šīm valodām vietne ir sekmīgi <localizationGlossaryLink>lokalizēta</localizationGlossaryLink>, un tajā ir pietiekami daudz <sentenceCollectionGlossaryLink>teikumu</sentenceCollectionGlossaryLink>, lai varētu turpināt <speakLink>runāt</speakLink> un <listenLink>klausīties</ listenLink>.
 # lastUpdatedTimeStamp is a timestamp that indicates when the language stats was last updated
 language-section-last-updated = Pēdējo reizi atjaunināts: { $lastUpdatedTimeStamp }
+language-communities = Lūgums apsvērt iespēju pievienot savus kopienas kanālus <communitiesLink>COMMUNITIES.md dokumentam GitHub</communitiesLink>.
 languages-show-more = Rādīt vairāk
 languages-show-less = Rādīt mazāk
 language-meter-in-progress = Progress
@@ -21,8 +22,8 @@ contribute = Veic ieguldījumu
 get-involved-button = Iesaisties
 get-involved-title = Sniedz ieguldījumu { $lang } valodā
 get-involved-text =
-    Paldies par jūsu interesi piedalīties { $lang } valodā. Mēs cītīgi strādājam, lai ikviena valoda būtu gatava startam un regulāri
-    informējam komandas ar e-pasta palīdzību. Ja vēlaties piedalīties, lūdzu, norādiet savu e-pasta adresi zemāk.
+    Paldies par interesi līdzdarboties { $lang } valodā. Mēs cītīgi strādājam, lai ikviena valoda būtu gatava palaišanai un
+    ziņojam komandām ar e-pasta starpniecību. Ja ir vēlēšanās piedalīties, lūgums zemāk norādīt savu e-pasta adresi.
 get-involved-form-title = Pieraksties { $lang } valodas jaunumiem:
 get-involved-email =
     .label = E-pasts
